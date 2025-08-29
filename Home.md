@@ -4,7 +4,7 @@ Este Proyecto busca poder digitalizar el servicio de **prestamos de consumo** de
 
 ## Índice
 
-- [[README]]
+
 - [[Objetivos]]
 - [[Modelo de Dominio]]
 - [[Diagrama de Contexto]]
