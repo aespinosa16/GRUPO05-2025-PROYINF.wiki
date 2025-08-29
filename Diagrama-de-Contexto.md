@@ -6,3 +6,4 @@ Cada flecha representa un **flujo de información**, como solicitudes, aprobacio
 
 
 
+![DIAGRAMA CONTEXTO INF_page-0001](https://github.com/user-attachments/assets/67b64d1c-3150-4fe4-867c-23bd5c464fa0)
