@@ -1,4 +1,3 @@
-# Objetivos  
 Recopilación de objetivos a cumplir para el correcto funcionamiento del sistema según los requerimientos del cliente.
 
 ---
