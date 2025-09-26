@@ -3,5 +3,4 @@ Los diagramas de secuencia permiten representar de manera gráfica cómo interac
 A continuación, se presentan tres diagramas de secuencia, cada uno vinculado a una de las Historias de Usuario seleccionadas como más relevantes para el avance del proyecto.
 
 
-![alt](url)
 <img width="1237" height="560" alt="image" src="https://github.com/user-attachments/assets/755b54b5-d0cb-4339-99a0-68195eee86af" />
