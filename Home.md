@@ -9,4 +9,4 @@ Este Proyecto busca poder digitalizar el servicio de **prestamos de consumo** de
 - [[Modelo de Dominio]]
 - [[Diagrama de Contexto]]
 - [[Actores Relevantes]]
-- [[Diagramas de Secuencias]]
+
