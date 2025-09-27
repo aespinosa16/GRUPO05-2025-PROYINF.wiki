@@ -3,12 +3,17 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 
 ## Correcciones post Hito 1
 
+### Documentación:
+
++ Se crea tag "hito-1".
+
+### Wiki - Actores Relevantes:
+
++ Se agrega el actor faltante "Comunicación", que estaba únicamente incluido en el Diagrama de Contexto.  
++ Se cambian los nombres de los actores para que compartan nombre con sus homólogos en el Diagrama de Contexto.
+
 ### Wiki - Modelo de Dominio:
 
 + Se corrige la relación entre Contrato y Préstamo, ahora es 1..1.
 + "Reglas" ahora es un atributo de EvaluaciónRiesgo y deja de ser una entidad propia.
 +
-
-### Documentación:
-
-+ Se crea tag "hito-1".
