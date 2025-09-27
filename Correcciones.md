@@ -1,6 +1,7 @@
-# Correcciones realizadas posterior a entrega
+En esta entrada se mantiene registro de cada cambio realizado para satisfacer las observaciones hechas por el equipo de revisión.
+Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como requeridos en el feedback recibido tras la entrega de cada hito.
 
-## Correcciones de Hito 1
+## Correcciones post Hito 1
 
 ### Wiki - Modelo de Dominio:
 
