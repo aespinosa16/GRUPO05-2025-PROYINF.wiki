@@ -14,6 +14,6 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 
 ### Wiki - Modelo de Dominio:
 
-+ Se corrige la relación entre Contrato y Préstamo, ahora es 1..1.
-+ "Reglas" ahora es un atributo de EvaluaciónRiesgo y deja de ser una entidad propia.
-+
++ Se corrige la relación entre "Contrato" y "Préstamo", ahora es 1..1.
++ "Reglas" ahora es un atributo de "EvaluaciónRiesgo" y deja de ser una entidad propia.
++ "Scoring" ya no es una entidad.
