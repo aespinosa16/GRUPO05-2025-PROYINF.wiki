@@ -10,4 +10,5 @@ Este Proyecto busca poder digitalizar el servicio de **prestamos de consumo** de
 - [[Diagrama de Contexto]]
 - [[Actores Relevantes]]
 - [Diagramas de Secuencia](Diagramas-de-Secuencia)
+- [[Correcciones]]
 
