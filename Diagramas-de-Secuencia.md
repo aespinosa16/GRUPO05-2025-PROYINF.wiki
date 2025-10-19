@@ -16,4 +16,4 @@ A continuación, se presentan tres diagramas de secuencia, cada uno vinculado a 
 
 ### Diagrama de secuencia : HU3_EvaluacionRiesgo
 
-<img width="1247" height="548" alt="image" src="https://github.com/user-attachments/assets/e52f3ab6-8abe-4dbd-b31f-765276ecc814" />
+<<img width="1426" height="624" alt="image" src="https://github.com/user-attachments/assets/eaf7a04e-df67-4e5f-b8f9-7872aa382e2e" />>
