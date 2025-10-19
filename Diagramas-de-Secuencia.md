@@ -17,3 +17,7 @@ A continuación, se presentan tres diagramas de secuencia, cada uno vinculado a 
 ### Diagrama de secuencia : HU3_EvaluacionRiesgo
 
 <<img width="1426" height="624" alt="image" src="https://github.com/user-attachments/assets/eaf7a04e-df67-4e5f-b8f9-7872aa382e2e" />>
+
+###  Diagrama de secuencia : HU4_Firma_Digital_de_Documentos
+<img width="1434" height="502" alt="image" src="https://github.com/user-attachments/assets/dadef0b8-dcc6-4cb2-9198-eb535c27289e" />
+
