@@ -4,5 +4,5 @@ Cada rectángulo representa una clase conceptual con sus atributos simples, mien
 
 
 
-<img width="1018" height="687" alt="image" src="https://github.com/user-attachments/assets/ad4cba8a-d7b7-4985-8b66-1937e3d2197d" />
+
 
