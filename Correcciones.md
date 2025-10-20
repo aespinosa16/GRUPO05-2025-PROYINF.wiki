@@ -31,3 +31,4 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 ### Wiki - Modelo de Dominio:
 
 + Se compacta el modelo de dominio hasta solo 13 entidades.
++ Se eliminaron 6 entidades: "Simulacion", "ValidacionIdentidad", "Desembolso", "BancoExterno", "ReporteExterno", "Documento". Principalmente para un mayor flujo a la hora de entender nuestro Modelo y ser más precisos.
