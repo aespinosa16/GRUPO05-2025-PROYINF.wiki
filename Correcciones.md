@@ -25,7 +25,7 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 
 + Se cambia el formato en el nombre de historias de usuario (issues). Ahora siguen el formato: HUX - <<Título>>.
 
-### Issues
+### Issues - HU3:
 
 + Se cambia el usuario en "HU3 – Evaluación de riesgo crediticio" de "Sistema evaluador" a "cliente que ha enviado su solicitud de préstamo".
 
