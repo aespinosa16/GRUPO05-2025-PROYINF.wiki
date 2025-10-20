@@ -17,4 +17,18 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 + Se corrige la relación entre "Contrato" y "Préstamo", ahora es 1..1.
 + "Reglas" ahora es un atributo de "EvaluaciónRiesgo" y deja de ser una entidad propia.
 + "Scoring" ya no es una entidad.
-+ Se eliminaron 6 entidades: "Simulacion", "ValidacionIdentidad", "BancoExterno", "Desembolso", "ReporteExterno", "Documento". Principalmente para un mayor flujo a la hora de entender nuestro Modelo y ser más precisos.
++ Se eliminaron 3 entidades: "Simulacion", "ValidacionIdentidad", "BancoExterno", "ReporteExterno", "Documento". Principalmente para un mayor flujo a la hora de entender nuestro Modelo y ser más precisos.
+
+## Correcciones post Hito 2
+
+### Documentación:
+
++ Se cambia el formato en el nombre de historias de usuario (issues). Ahora siguen el formato: HUX - <<Título>>.
+
+### Issues
+
++ Se cambia el usuario en "HU3 – Evaluación de riesgo crediticio" de "Sistema evaluador" a "cliente que ha enviado su solicitud de préstamo".
+
+### Wiki - Modelo de Dominio:
+
++ Se compacta el modelo de dominio hasta solo 13 entidades.
