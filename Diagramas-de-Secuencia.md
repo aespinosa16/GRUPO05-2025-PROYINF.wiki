@@ -21,3 +21,5 @@ A continuación, se presentan tres diagramas de secuencia, cada uno vinculado a 
 ###  Diagrama de secuencia : HU4_Firma_Digital_de_Documentos
 <img width="1434" height="502" alt="image" src="https://github.com/user-attachments/assets/dadef0b8-dcc6-4cb2-9198-eb535c27289e" />
 
+###  Diagrama de secuencia : HU5_Notificación_de_Confirmación_de_Desembolso
+<img width="1433" height="624" alt="image" src="https://github.com/user-attachments/assets/43992017-ec10-43f7-957f-4db845691686" />
