@@ -44,3 +44,13 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 ### Documentación:
 
 + Se graba un video explicativo donde se habla más en profundidad sobre los cumplimientos de las HUs y se mencionan funcionalidades que faltan por implementar.
+
+## Correcciones post Hito 4
+
+### Documentación:
+
++ Se actualiza contenido del README, ahora el path para situarse con Docker está correctamente expresado.
+
+### Wiki - Correciones:
+
++ Se actualiza la sección de Correcciones en la Wiki.
