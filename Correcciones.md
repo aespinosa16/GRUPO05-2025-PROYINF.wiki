@@ -32,3 +32,15 @@ Dichos cambios registrados son, exclusivamente, aquellos que se mencionen como r
 
 + Se compacta el modelo de dominio hasta solo 13 entidades.
 + Se eliminaron 6 entidades: "Simulacion", "ValidacionIdentidad", "Desembolso", "BancoExterno", "ReporteExterno", "Documento". Principalmente para un mayor flujo a la hora de entender nuestro Modelo y ser más precisos.
+
+## Correcciones post Hito 3
+
+### Código:
+
++ Se implementa un archivo `.gitignore` para evitar subir accidentalmente el directorio `node_modules`.
++ Se crea el prototipo correspondiente a la HU2 (Solictud de Crédito).
++ Se profundiza en el aspecto funcional del prototipo para cumplir con funcionalidades básicas.
+
+### Documentación:
+
++ Se graba un video explicativo donde se habla más en profundidad sobre los cumplimientos de las HUs y se mencionan funcionalidades que faltan por implementar.
